@@ -12,5 +12,5 @@ Desenvolvedor Full Stack focado em aplicações web em produção, arquitetura m
 Atualmente meus principais projetos estão em **repositórios privados** por se tratarem de sistemas comerciais em produção. Caso queira conversar sobre arquitetura, decisões técnicas ou ver demonstrações em call, será um prazer!
 
 #### 📫 Contato
-- **LinkedIn:** [seu-link-aqui]
-- **E-mail:** [seu-email-aqui]
+- **LinkedIn:** www.linkedin.com/in/soupatrickpinheiro
+- **E-mail:** patrickkauafp999@gmail.com
