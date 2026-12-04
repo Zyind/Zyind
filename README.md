@@ -1,16 +1,16 @@
-## Hi there 👋
+### Olá, eu sou o Patrick 👋
 
-<!--
-**Zyind/Zyind** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Full Stack focado em aplicações web em produção, arquitetura multi-tenant, APIs REST e fluxos de entrega acelerados com IA.
 
-Here are some ideas to get you started:
+#### 🛠 Stack Principal
+- **Linguagens:** TypeScript, JavaScript, SQL
+- **Backend:** Node.js, NestJS, Prisma ORM, APIs REST, WebSockets
+- **Frontend:** Vue 3, Nuxt 3, Tailwind CSS, HTML5/CSS3
+- **Dados & Infra:** PostgreSQL, Redis, Docker, Git, CI/CD
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🔒 Sobre meus repositórios
+Atualmente meus principais projetos estão em **repositórios privados** por se tratarem de sistemas comerciais em produção. Caso queira conversar sobre arquitetura, decisões técnicas ou ver demonstrações em call, será um prazer!
+
+#### 📫 Contato
+- **LinkedIn:** [seu-link-aqui]
+- **E-mail:** [seu-email-aqui]
